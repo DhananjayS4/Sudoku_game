@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Sudoku</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>Sudoku<span class="accent">Pro</span></h1>
+            <p>A beautifully designed, premium generator.</p>
+        </header>
+        
+        <div class="controls">
+            <div class="custom-select">
+                <select id="difficulty-select">
+                    <option value="very easy">Very Easy</option>
+                    <option value="easy">Easy</option>
+                    <option value="medium" selected>Medium</option>
+                    <option value="hard">Hard</option>
+                    <option value="master">Master</option>
+                </select>
+            </div>
+            <button id="generate-btn" class="btn-primary">Generate Puzzle</button>
+            <button id="check-btn" class="btn-secondary">Check Solution</button>
+        </div>
+
+        <div class="board-container">
+            <div id="sudoku-board" class="sudoku-board">
+                <!-- Board cells generated via JS -->
+            </div>
+        </div>
+
+        <div id="status-message" class="status-message hidden"></div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
